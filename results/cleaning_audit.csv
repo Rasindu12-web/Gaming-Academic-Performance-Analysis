@@ -1,0 +1,10 @@
+measure,value
+raw rows,756
+duplicate IDs removed,6
+impossible daily totals removed,0
+missing/invalid target rows removed,5
+clean rows retained,745
+invalid feature values set to missing,2
+missing gaming_hours,13
+missing study_hours,11
+missing sleep_hours,12
